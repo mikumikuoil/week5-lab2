@@ -1,16 +1,26 @@
 #include <iostream>
-
-// TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
+using namespace std;
 int main() {
-    // TIP Press <shortcut actionId="RenameElement"/> when your caret is at the <b>lang</b> variable name to see how CLion can help you rename it.
-    auto lang = "C++";
-    std::cout << "Hello and welcome to " << lang << "!\n";
-
-    for (int i = 1; i <= 5; i++) {
-        // TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-        std::cout << "i = " << i << std::endl;
-    }
-
-    return 0;
-    // TIP See CLion help at <a href="https://www.jetbrains.com/help/clion/">jetbrains.com/help/clion/</a>. Also, you can try interactive lessons for CLion by selecting 'Help | Learn IDE Features' from the main menu.
+    int c=0,total=0,posc=0,negc=0;
+    int newc;
+    float avg=0.0;
+   do {
+        cout<<"Enter numbers (0 to stop): ";
+        cin>>newc;
+        if (newc>0) {
+            posc++;
+            c++;
+            total+=newc;
+        }
+        else if (newc<0) {
+            negc++;
+            c++;
+            total+=newc;
+        }
+    } while (newc!=0);
+    avg=float(total)/float(c);
+    cout<<"Average: "<<avg<<endl;
+    cout<<"Total: "<<total<<endl;
+    cout<<"The number of positives is "<<posc<<endl;
+    cout<<"The number of negatives is "<<negc<<endl;
 }
